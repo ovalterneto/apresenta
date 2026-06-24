@@ -1,0 +1,112 @@
+/*Reset padrão navegador*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+/*Cores Institucionais*/
+:root {
+    --cor-primaria: #ffffff;
+    --cor-secundaria: #ffee00;
+    --cor-sucesso: #28a745;
+    --cor-perigo: #dc3545;
+    --cor-alerta: #ffc107;
+    --cor-info: #01ddff;
+    --cor-claro: #f8f9fa;
+    --cor-escuro: #111111;
+}
+
+/*Config Background*/
+body {
+    background-color: var(--cor-escuro);
+    color: var(--cor-primaria);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/*Cartão de conteúdo*/
+.container {
+    text-align: center;
+    padding: 40px;
+    border-radius: 12px;
+    background-color: var(--cor-claro);
+    color: var(--cor-escuro);
+    box-shadow: 0 4px 15px var(--cor-escuro);
+    max-width: 400px;
+    width: 90%;
+}
+
+/*Estilo Foto Perfil*/
+.perfil-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--cor-secundaria);
+    margin-bottom: 15px;
+    align-items: center;
+    margin: 5% 35%;
+}
+
+/*Estilo dos Textos*/
+.perfil-h1 {
+    font-size: 1.5rem;
+    color: var(--cor-info);
+    text-align: center;
+}
+
+.perfil-h2 {
+    font-size: 1.25rem;
+    color: var(--cor-secundaria);
+    margin-bottom: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.perfil-h3 {
+    font-size: 1.25rem;
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.sobre {
+    font-size: 1rem;
+    color: var(--cor-primaria);
+    margin-bottom: 30px;
+    line-height: 1.5;
+    text-align: center;
+    margin: 20px 20%;
+}
+
+/*Estilo dos Botões*/
+.links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.botao {
+    padding: 12px 20px;
+    margin: 0 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-escuro);
+    text-decoration: none;
+    text-align: center;
+}
+
+.botao:hover {
+    background-color: var(--cor-info);
+    color: var(--cor-primaria);
+}
